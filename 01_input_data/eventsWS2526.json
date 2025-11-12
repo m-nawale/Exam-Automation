@@ -1,0 +1,2919 @@
+[
+  {
+    "guid": "0x09E319CC5ADC4DF8B372972935C6D2B3",
+    "title": "Übungen zu Globale Produktion",
+    "titleEN": "Tutorial Global Production",
+    "isConfirmed": false,
+    "courseNumber": "2149611",
+    "type": "Übung (Ü)",
+    "term": "WS 25/26",
+    "termCopyActive": false,
+    "iliasId": "",
+    "format": "Abgesagt",
+    "onlineExam": null,
+    "examType": null,
+    "language": "Englisch",
+    "canEdit": true,
+    "usesRecording": false,
+    "usesTranslator": false,
+    "notPublic": false,
+    "sws": 1.0,
+    "swsOld": "1",
+    "attendantNumber": 20,
+    "registrations": 0,
+    "publishedGrades": 0,
+    "prelimPublishedGrades": 0,
+    "totalGrades": 0,
+    "appointments": [
+      {
+        "rooms": [],
+        "startDate": "2025-10-31T15:45:00",
+        "endDate": "2026-02-20T17:15:00",
+        "periodScheme": 7
+      }
+    ],
+    "hasAppointment": true,
+    "sortAppointment": "2025-10-31T15:45:00",
+    "lecturers": [
+      {
+        "lastName": "Lanza",
+        "firstName": "Gisela",
+        "eMail": "gisela.lanza@kit.edu",
+        "title": "Prof. Dr.-Ing.",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Benfer",
+        "firstName": "Martin",
+        "eMail": "martin.benfer@kit.edu",
+        "title": "Dr.-Ing.",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "editors": [
+      {
+        "lastName": "Fuchs",
+        "firstName": "Karin",
+        "eMail": "karin.fuchs@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Schuster",
+        "firstName": "Lilia",
+        "eMail": "lilia.schuster@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "regStart": null,
+    "regEnd": null,
+    "ess": null,
+    "lss": null,
+    "units": [
+      {
+        "name": "KIT-Fakultät für Maschinenbau",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau"
+      },
+      {
+        "name": "Institut für Produktionstechnik",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau > Institut für Produktionstechnik"
+      }
+    ],
+    "isRelevantForEvaluation": false,
+    "teachingUnit": "LE Maschinenbau",
+    "hasEvaluationRequested": false,
+    "evaluationStatus": 0,
+    "bricks": [
+      "T-MACH-110981"
+    ],
+    "createdBy": "Semesterübertrag",
+    "hasHeadings": false
+  },
+  {
+    "guid": "0xE8A9E8BDB2E64439B4FE98B6265FE3D9",
+    "title": "Lernfabrik Globale Produktion",
+    "titleEN": "Learning Factory “Global Production“",
+    "isConfirmed": true,
+    "courseNumber": "2149612",
+    "type": "Seminar / Praktikum (S/P)",
+    "term": "WS 25/26",
+    "termCopyActive": true,
+    "iliasId": "2638309",
+    "format": "Präsenz/Online gemischt",
+    "onlineExam": null,
+    "examType": null,
+    "language": "Deutsch",
+    "canEdit": true,
+    "usesRecording": false,
+    "usesTranslator": false,
+    "notPublic": false,
+    "sws": 4.0,
+    "swsOld": "4",
+    "attendantNumber": 10,
+    "registrations": 0,
+    "publishedGrades": 0,
+    "prelimPublishedGrades": 0,
+    "totalGrades": 0,
+    "appointments": [],
+    "hasAppointment": false,
+    "sortAppointment": null,
+    "lecturers": [
+      {
+        "lastName": "Lanza",
+        "firstName": "Gisela",
+        "eMail": "gisela.lanza@kit.edu",
+        "title": "Prof. Dr.-Ing.",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "editors": [
+      {
+        "lastName": "Fuchs",
+        "firstName": "Karin",
+        "eMail": "karin.fuchs@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Schuster",
+        "firstName": "Lilia",
+        "eMail": "lilia.schuster@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "regStart": null,
+    "regEnd": null,
+    "ess": null,
+    "lss": null,
+    "units": [
+      {
+        "name": "KIT-Fakultät für Maschinenbau",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau"
+      },
+      {
+        "name": "Institut für Produktionstechnik",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau > Institut für Produktionstechnik"
+      }
+    ],
+    "isRelevantForEvaluation": true,
+    "teachingUnit": "LE Maschinenbau",
+    "hasEvaluationRequested": false,
+    "evaluationStatus": 0,
+    "bricks": [
+      "T-MACH-105783",
+      "T-MACH-113988"
+    ],
+    "createdBy": "Semesterübertrag",
+    "hasHeadings": false
+  },
+  {
+    "guid": "0xD7D9C63609BC456DA74A0140D4A36563",
+    "title": "Global Production",
+    "titleEN": "Global Production",
+    "isConfirmed": true,
+    "courseNumber": "2149613",
+    "type": "Vorlesung (V)",
+    "term": "WS 25/26",
+    "termCopyActive": true,
+    "iliasId": "2748194",
+    "format": "Präsenz/Online gemischt",
+    "onlineExam": null,
+    "examType": null,
+    "language": "Englisch",
+    "canEdit": true,
+    "usesRecording": false,
+    "usesTranslator": false,
+    "notPublic": false,
+    "sws": 2.0,
+    "swsOld": "2",
+    "attendantNumber": 100,
+    "registrations": 0,
+    "publishedGrades": 0,
+    "prelimPublishedGrades": 0,
+    "totalGrades": 0,
+    "appointments": [
+      {
+        "rooms": [
+          "50.38 Raum 0.22"
+        ],
+        "startDate": "2025-10-28T09:45:00",
+        "endDate": "2026-02-17T11:15:00",
+        "periodScheme": 7
+      }
+    ],
+    "hasAppointment": true,
+    "sortAppointment": "2025-10-28T09:45:00",
+    "lecturers": [
+      {
+        "lastName": "Lanza",
+        "firstName": "Gisela",
+        "eMail": "gisela.lanza@kit.edu",
+        "title": "Prof. Dr.-Ing.",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "editors": [
+      {
+        "lastName": "Fuchs",
+        "firstName": "Karin",
+        "eMail": "karin.fuchs@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Schuster",
+        "firstName": "Lilia",
+        "eMail": "lilia.schuster@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "regStart": null,
+    "regEnd": null,
+    "ess": null,
+    "lss": null,
+    "units": [
+      {
+        "name": "KIT-Fakultät für Maschinenbau",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau"
+      },
+      {
+        "name": "Institut für Produktionstechnik",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau > Institut für Produktionstechnik"
+      }
+    ],
+    "isRelevantForEvaluation": true,
+    "teachingUnit": "LE Maschinenbau",
+    "hasEvaluationRequested": false,
+    "evaluationStatus": 0,
+    "bricks": [
+      "T-MACH-105158",
+      "T-MACH-108848",
+      "T-MACH-110337",
+      "T-MACH-110991",
+      "T-MACH-113832",
+      "T-MACH-114031",
+      "T-MACH-114800"
+    ],
+    "createdBy": "Semesterübertrag",
+    "hasHeadings": false
+  },
+  {
+    "guid": "0x4C470D61909745B595D737A466EE3CA6",
+    "title": "Tutorial Global Production for Department of Economics and Management",
+    "titleEN": "Tutorial Global Production for Department of Economics and Management",
+    "isConfirmed": true,
+    "courseNumber": "2149615",
+    "type": "Übung (Ü)",
+    "term": "WS 25/26",
+    "termCopyActive": true,
+    "iliasId": "2748195",
+    "format": "Präsenz",
+    "onlineExam": null,
+    "examType": null,
+    "language": "Englisch",
+    "canEdit": true,
+    "usesRecording": false,
+    "usesTranslator": false,
+    "notPublic": false,
+    "sws": null,
+    "swsOld": "",
+    "attendantNumber": 100,
+    "registrations": 0,
+    "publishedGrades": 0,
+    "prelimPublishedGrades": 0,
+    "totalGrades": 0,
+    "appointments": [
+      {
+        "rooms": [
+          "30.41 Chemie-Hörsaal Nr. 1 (HS1)"
+        ],
+        "startDate": "2025-10-31T15:45:00",
+        "endDate": "2026-02-20T17:15:00",
+        "periodScheme": 7
+      }
+    ],
+    "hasAppointment": true,
+    "sortAppointment": "2025-10-31T15:45:00",
+    "lecturers": [
+      {
+        "lastName": "Lanza",
+        "firstName": "Gisela",
+        "eMail": "gisela.lanza@kit.edu",
+        "title": "Prof. Dr.-Ing.",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Benfer",
+        "firstName": "Martin",
+        "eMail": "martin.benfer@kit.edu",
+        "title": "Dr.-Ing.",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "editors": [
+      {
+        "lastName": "Fuchs",
+        "firstName": "Karin",
+        "eMail": "karin.fuchs@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Schuster",
+        "firstName": "Lilia",
+        "eMail": "lilia.schuster@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "regStart": null,
+    "regEnd": null,
+    "ess": null,
+    "lss": null,
+    "units": [
+      {
+        "name": "KIT-Fakultät für Maschinenbau",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau"
+      },
+      {
+        "name": "Institut für Produktionstechnik",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau > Institut für Produktionstechnik"
+      }
+    ],
+    "isRelevantForEvaluation": true,
+    "teachingUnit": "LE Maschinenbau",
+    "hasEvaluationRequested": false,
+    "evaluationStatus": 0,
+    "bricks": [],
+    "createdBy": "Semesterübertrag",
+    "hasHeadings": false
+  },
+  {
+    "guid": "0x184B3EAE2EB041EDA40FC144FAD99D66",
+    "title": "Nachhaltige Produktionswirtschaft",
+    "titleEN": "Sustainable Production Economics",
+    "isConfirmed": true,
+    "courseNumber": "2149616",
+    "type": "Vorlesung / Übung (VÜ)",
+    "term": "WS 25/26",
+    "termCopyActive": true,
+    "iliasId": "2748196",
+    "format": "Präsenz",
+    "onlineExam": null,
+    "examType": null,
+    "language": "Deutsch",
+    "canEdit": true,
+    "usesRecording": false,
+    "usesTranslator": false,
+    "notPublic": false,
+    "sws": 4.0,
+    "swsOld": "4",
+    "attendantNumber": 400,
+    "registrations": 0,
+    "publishedGrades": 0,
+    "prelimPublishedGrades": 0,
+    "totalGrades": 0,
+    "appointments": [
+      {
+        "rooms": [
+          "50.35 Hörsaal am Fasanengarten  (HS a.F.)"
+        ],
+        "startDate": "2025-10-27T14:00:00",
+        "endDate": "2026-02-16T15:30:00",
+        "periodScheme": 7
+      },
+      {
+        "rooms": [
+          "50.35 Hörsaal am Fasanengarten  (HS a.F.)"
+        ],
+        "startDate": "2025-10-31T14:00:00",
+        "endDate": "2026-02-20T15:30:00",
+        "periodScheme": 7
+      }
+    ],
+    "hasAppointment": true,
+    "sortAppointment": "2025-10-27T14:00:00",
+    "lecturers": [
+      {
+        "lastName": "Lanza",
+        "firstName": "Gisela",
+        "eMail": "gisela.lanza@kit.edu",
+        "title": "Prof. Dr.-Ing.",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "editors": [
+      {
+        "lastName": "Fuchs",
+        "firstName": "Karin",
+        "eMail": "karin.fuchs@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Schuster",
+        "firstName": "Lilia",
+        "eMail": "lilia.schuster@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "regStart": null,
+    "regEnd": null,
+    "ess": null,
+    "lss": null,
+    "units": [
+      {
+        "name": "KIT-Fakultät für Maschinenbau",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau"
+      },
+      {
+        "name": "Institut für Produktionstechnik",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau > Institut für Produktionstechnik"
+      }
+    ],
+    "isRelevantForEvaluation": true,
+    "teachingUnit": "LE Maschinenbau",
+    "hasEvaluationRequested": false,
+    "evaluationStatus": 0,
+    "bricks": [
+      "T-MACH-111859"
+    ],
+    "createdBy": "Semesterübertrag",
+    "hasHeadings": false
+  },
+  {
+    "guid": "0xC9F1B1E16EE142408B2FA028956E63B2",
+    "title": "International Production Engineering B",
+    "titleEN": "International Production Engineering B",
+    "isConfirmed": true,
+    "courseNumber": "2149620",
+    "type": "Vorlesung (V)",
+    "term": "WS 25/26",
+    "termCopyActive": true,
+    "iliasId": "",
+    "format": "Präsenz/Online gemischt",
+    "onlineExam": null,
+    "examType": null,
+    "language": "Deutsch",
+    "canEdit": true,
+    "usesRecording": false,
+    "usesTranslator": false,
+    "notPublic": false,
+    "sws": 2.0,
+    "swsOld": "2",
+    "attendantNumber": 5,
+    "registrations": 0,
+    "publishedGrades": 0,
+    "prelimPublishedGrades": 0,
+    "totalGrades": 0,
+    "appointments": [],
+    "hasAppointment": false,
+    "sortAppointment": null,
+    "lecturers": [
+      {
+        "lastName": "Fleischer",
+        "firstName": "Jürgen",
+        "eMail": "juergen.fleischer@kit.edu",
+        "title": "Prof. Dr.-Ing.",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "editors": [
+      {
+        "lastName": "Fuchs",
+        "firstName": "Karin",
+        "eMail": "karin.fuchs@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Schuster",
+        "firstName": "Lilia",
+        "eMail": "lilia.schuster@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "regStart": null,
+    "regEnd": null,
+    "ess": null,
+    "lss": null,
+    "units": [
+      {
+        "name": "KIT-Fakultät für Maschinenbau",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau"
+      },
+      {
+        "name": "Institut für Produktionstechnik",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau > Institut für Produktionstechnik"
+      }
+    ],
+    "isRelevantForEvaluation": false,
+    "teachingUnit": "LE Maschinenbau",
+    "hasEvaluationRequested": false,
+    "evaluationStatus": 2,
+    "bricks": [
+      "T-MACH-110335",
+      "T-MACH-114144"
+    ],
+    "createdBy": "Semesterübertrag",
+    "hasHeadings": false
+  },
+  {
+    "guid": "0x2292E261BC2C472D9F9FFB229A254260",
+    "title": "Schnelle Industrialisierung von unreifen Produkten am Beispiel der Elektromobilität",
+    "titleEN": "Rapid Industrialization of Immature Products using the Example of Electric Mobility",
+    "isConfirmed": true,
+    "courseNumber": "2149621",
+    "type": "Vorlesung (V)",
+    "term": "WS 25/26",
+    "termCopyActive": true,
+    "iliasId": "2748228",
+    "format": "Präsenz",
+    "onlineExam": null,
+    "examType": null,
+    "language": "Deutsch",
+    "canEdit": true,
+    "usesRecording": false,
+    "usesTranslator": false,
+    "notPublic": false,
+    "sws": 2.0,
+    "swsOld": "2",
+    "attendantNumber": 30,
+    "registrations": 0,
+    "publishedGrades": 0,
+    "prelimPublishedGrades": 0,
+    "totalGrades": 0,
+    "appointments": [
+      {
+        "rooms": [
+          "Karlsruher Forschungsfabrik (Geb. 70.41)*"
+        ],
+        "startDate": "2025-11-03T14:00:00",
+        "endDate": "2025-11-03T19:00:00",
+        "periodScheme": 1
+      },
+      {
+        "rooms": [
+          "Karlsruher Forschungsfabrik (Geb. 70.41)*"
+        ],
+        "startDate": "2025-11-04T14:00:00",
+        "endDate": "2025-11-04T19:00:00",
+        "periodScheme": 1
+      },
+      {
+        "rooms": [
+          "Karlsruher Forschungsfabrik (Geb. 70.41)*"
+        ],
+        "startDate": "2025-11-05T14:00:00",
+        "endDate": "2025-11-05T19:00:00",
+        "periodScheme": 1
+      },
+      {
+        "rooms": [
+          "Karlsruher Forschungsfabrik (Geb. 70.41)*"
+        ],
+        "startDate": "2025-11-06T14:00:00",
+        "endDate": "2025-11-06T19:00:00",
+        "periodScheme": 1
+      },
+      {
+        "rooms": [
+          "Karlsruher Forschungsfabrik (Geb. 70.41)*"
+        ],
+        "startDate": "2025-11-07T14:00:00",
+        "endDate": "2025-11-07T19:00:00",
+        "periodScheme": 1
+      }
+    ],
+    "hasAppointment": true,
+    "sortAppointment": "2025-11-03T14:00:00",
+    "lecturers": [
+      {
+        "lastName": "Bauer",
+        "firstName": "Jörg",
+        "eMail": "ws7074@partner.kit.edu",
+        "title": "Dr.",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "editors": [
+      {
+        "lastName": "Fuchs",
+        "firstName": "Karin",
+        "eMail": "karin.fuchs@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Schuster",
+        "firstName": "Lilia",
+        "eMail": "lilia.schuster@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "regStart": null,
+    "regEnd": null,
+    "ess": null,
+    "lss": null,
+    "units": [
+      {
+        "name": "KIT-Fakultät für Maschinenbau",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau"
+      },
+      {
+        "name": "Institut für Produktionstechnik",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau > Institut für Produktionstechnik"
+      }
+    ],
+    "isRelevantForEvaluation": true,
+    "teachingUnit": "LE Maschinenbau",
+    "hasEvaluationRequested": false,
+    "evaluationStatus": 0,
+    "bricks": [
+      "T-MACH-113031"
+    ],
+    "createdBy": "Semesterübertrag",
+    "hasHeadings": false
+  },
+  {
+    "guid": "0x2CD4DB0AFC084C44A139687F540041DB",
+    "title": "Anleitung zu wissenschaftlichen Abschlussarbeiten",
+    "titleEN": "",
+    "isConfirmed": true,
+    "courseNumber": "2149654",
+    "type": "Seminar (S)",
+    "term": "WS 25/26",
+    "termCopyActive": true,
+    "iliasId": "",
+    "format": "Präsenz/Online gemischt",
+    "onlineExam": null,
+    "examType": null,
+    "language": "Deutsch",
+    "canEdit": true,
+    "usesRecording": false,
+    "usesTranslator": false,
+    "notPublic": false,
+    "sws": 2.0,
+    "swsOld": "2",
+    "attendantNumber": null,
+    "registrations": 0,
+    "publishedGrades": 0,
+    "prelimPublishedGrades": 0,
+    "totalGrades": 0,
+    "appointments": [],
+    "hasAppointment": false,
+    "sortAppointment": null,
+    "lecturers": [
+      {
+        "lastName": "Fleischer",
+        "firstName": "Jürgen",
+        "eMail": "juergen.fleischer@kit.edu",
+        "title": "Prof. Dr.-Ing.",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Lanza",
+        "firstName": "Gisela",
+        "eMail": "gisela.lanza@kit.edu",
+        "title": "Prof. Dr.-Ing.",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Schulze",
+        "firstName": "Volker",
+        "eMail": "volker.schulze@kit.edu",
+        "title": "Prof. Dr.-Ing.",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Zanger",
+        "firstName": "Frederik",
+        "eMail": "frederik.zanger@kit.edu",
+        "title": "Prof. Dr.-Ing.",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "editors": [
+      {
+        "lastName": "Fuchs",
+        "firstName": "Karin",
+        "eMail": "karin.fuchs@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Schuster",
+        "firstName": "Lilia",
+        "eMail": "lilia.schuster@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "regStart": null,
+    "regEnd": null,
+    "ess": null,
+    "lss": null,
+    "units": [
+      {
+        "name": "KIT-Fakultät für Maschinenbau",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau"
+      },
+      {
+        "name": "Institut für Produktionstechnik",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau > Institut für Produktionstechnik"
+      }
+    ],
+    "isRelevantForEvaluation": false,
+    "teachingUnit": "LE Maschinenbau",
+    "hasEvaluationRequested": false,
+    "evaluationStatus": 0,
+    "bricks": [],
+    "createdBy": "Semesterübertrag",
+    "hasHeadings": false
+  },
+  {
+    "guid": "0xC91DC4AF1A99455F8961938C64FDE77D",
+    "title": "Verzahntechnik",
+    "titleEN": "Gear Technology",
+    "isConfirmed": true,
+    "courseNumber": "2149655",
+    "type": "Vorlesung (V)",
+    "term": "WS 25/26",
+    "termCopyActive": true,
+    "iliasId": "2748230",
+    "format": "Präsenz",
+    "onlineExam": null,
+    "examType": null,
+    "language": "Deutsch",
+    "canEdit": true,
+    "usesRecording": false,
+    "usesTranslator": false,
+    "notPublic": false,
+    "sws": 2.0,
+    "swsOld": "2",
+    "attendantNumber": 20,
+    "registrations": 0,
+    "publishedGrades": 0,
+    "prelimPublishedGrades": 0,
+    "totalGrades": 0,
+    "appointments": [
+      {
+        "rooms": [
+          "10.91 C012*"
+        ],
+        "startDate": "2025-10-30T15:45:00",
+        "endDate": "2026-02-19T17:15:00",
+        "periodScheme": 7
+      }
+    ],
+    "hasAppointment": true,
+    "sortAppointment": "2025-10-30T15:45:00",
+    "lecturers": [
+      {
+        "lastName": "Klaiber",
+        "firstName": "Markus",
+        "eMail": "markus.klaiber@kit.edu",
+        "title": "Hon.-Prof. Dr.",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "editors": [
+      {
+        "lastName": "Fuchs",
+        "firstName": "Karin",
+        "eMail": "karin.fuchs@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Schuster",
+        "firstName": "Lilia",
+        "eMail": "lilia.schuster@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "regStart": null,
+    "regEnd": null,
+    "ess": null,
+    "lss": null,
+    "units": [
+      {
+        "name": "KIT-Fakultät für Maschinenbau",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau"
+      },
+      {
+        "name": "Institut für Produktionstechnik",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau > Institut für Produktionstechnik"
+      }
+    ],
+    "isRelevantForEvaluation": true,
+    "teachingUnit": "LE Maschinenbau",
+    "hasEvaluationRequested": false,
+    "evaluationStatus": 0,
+    "bricks": [
+      "T-MACH-102148"
+    ],
+    "createdBy": "Semesterübertrag",
+    "hasHeadings": false
+  },
+  {
+    "guid": "0xDA499D11FAA543CCADA35619C987B61F",
+    "title": "Grundlagen der Fertigungstechnik",
+    "titleEN": "Basics of Manufacturing Technology",
+    "isConfirmed": true,
+    "courseNumber": "2149658",
+    "type": "Vorlesung / Übung (VÜ)",
+    "term": "WS 25/26",
+    "termCopyActive": true,
+    "iliasId": "2748232",
+    "format": "Präsenz/Online gemischt",
+    "onlineExam": null,
+    "examType": null,
+    "language": "Deutsch",
+    "canEdit": true,
+    "usesRecording": false,
+    "usesTranslator": false,
+    "notPublic": false,
+    "sws": 2.0,
+    "swsOld": "2",
+    "attendantNumber": 400,
+    "registrations": 0,
+    "publishedGrades": 0,
+    "prelimPublishedGrades": 0,
+    "totalGrades": 0,
+    "appointments": [
+      {
+        "rooms": [
+          "30.21 Christian-Gerthsen-Hörsaal"
+        ],
+        "startDate": "2025-10-29T09:45:00",
+        "endDate": "2026-02-18T11:15:00",
+        "periodScheme": 7
+      }
+    ],
+    "hasAppointment": true,
+    "sortAppointment": "2025-10-29T09:45:00",
+    "lecturers": [
+      {
+        "lastName": "Schulze",
+        "firstName": "Volker",
+        "eMail": "volker.schulze@kit.edu",
+        "title": "Prof. Dr.-Ing.",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "editors": [
+      {
+        "lastName": "Fuchs",
+        "firstName": "Karin",
+        "eMail": "karin.fuchs@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Schuster",
+        "firstName": "Lilia",
+        "eMail": "lilia.schuster@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "regStart": null,
+    "regEnd": null,
+    "ess": null,
+    "lss": null,
+    "units": [
+      {
+        "name": "KIT-Fakultät für Maschinenbau",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau"
+      },
+      {
+        "name": "Institut für Produktionstechnik",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau > Institut für Produktionstechnik"
+      }
+    ],
+    "isRelevantForEvaluation": true,
+    "teachingUnit": "LE Maschinenbau",
+    "hasEvaluationRequested": false,
+    "evaluationStatus": 0,
+    "bricks": [
+      "T-MACH-105219",
+      "T-MACH-112928"
+    ],
+    "createdBy": "Semesterübertrag",
+    "hasHeadings": false
+  },
+  {
+    "guid": "0xAA397061C9644D72BA58A1DFD62CD98B",
+    "title": "Steuerung eines global agierenden Unternehmens - Am Beispiel der Robert BOSCH GmbH",
+    "titleEN": "Steering of a Global Operating Company - The Robert BOSCH GmbH as an Example",
+    "isConfirmed": true,
+    "courseNumber": "2149663",
+    "type": "Seminar (S)",
+    "term": "WS 25/26",
+    "termCopyActive": true,
+    "iliasId": "2690220",
+    "format": "Präsenz",
+    "onlineExam": null,
+    "examType": null,
+    "language": "Deutsch",
+    "canEdit": true,
+    "usesRecording": false,
+    "usesTranslator": false,
+    "notPublic": false,
+    "sws": 2.0,
+    "swsOld": "2",
+    "attendantNumber": 100,
+    "registrations": 0,
+    "publishedGrades": 0,
+    "prelimPublishedGrades": 0,
+    "totalGrades": 0,
+    "appointments": [
+      {
+        "rooms": [
+          "20.40 Neuer Hörsaal Architektur"
+        ],
+        "startDate": "2025-10-29T14:00:00",
+        "endDate": "2026-02-18T15:30:00",
+        "periodScheme": 7
+      }
+    ],
+    "hasAppointment": true,
+    "sortAppointment": "2025-10-29T14:00:00",
+    "lecturers": [
+      {
+        "lastName": "Grube",
+        "firstName": "Bernd",
+        "eMail": "bernd.grube@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "editors": [
+      {
+        "lastName": "Fuchs",
+        "firstName": "Karin",
+        "eMail": "karin.fuchs@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Schuster",
+        "firstName": "Lilia",
+        "eMail": "lilia.schuster@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "regStart": null,
+    "regEnd": null,
+    "ess": null,
+    "lss": null,
+    "units": [
+      {
+        "name": "KIT-Fakultät für Maschinenbau",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau"
+      },
+      {
+        "name": "Institut für Produktionstechnik",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau > Institut für Produktionstechnik"
+      }
+    ],
+    "isRelevantForEvaluation": false,
+    "teachingUnit": "LE Maschinenbau",
+    "hasEvaluationRequested": false,
+    "evaluationStatus": 0,
+    "bricks": [
+      "T-MACH-106375",
+      "T-MACH-110961"
+    ],
+    "createdBy": "Semesterübertrag",
+    "hasHeadings": false
+  },
+  {
+    "guid": "0x3C474B13B70A43F0B23D0BB1EEEAFFB7",
+    "title": "Produktionstechnisches Seminar",
+    "titleEN": "Seminar Production Technology",
+    "isConfirmed": true,
+    "courseNumber": "2149665",
+    "type": "Seminar (S)",
+    "term": "WS 25/26",
+    "termCopyActive": true,
+    "iliasId": "",
+    "format": "Präsenz/Online gemischt",
+    "onlineExam": null,
+    "examType": null,
+    "language": "Deutsch",
+    "canEdit": true,
+    "usesRecording": false,
+    "usesTranslator": false,
+    "notPublic": false,
+    "sws": 1.0,
+    "swsOld": "1",
+    "attendantNumber": 20,
+    "registrations": 0,
+    "publishedGrades": 0,
+    "prelimPublishedGrades": 0,
+    "totalGrades": 0,
+    "appointments": [],
+    "hasAppointment": false,
+    "sortAppointment": null,
+    "lecturers": [
+      {
+        "lastName": "Fleischer",
+        "firstName": "Jürgen",
+        "eMail": "juergen.fleischer@kit.edu",
+        "title": "Prof. Dr.-Ing.",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Lanza",
+        "firstName": "Gisela",
+        "eMail": "gisela.lanza@kit.edu",
+        "title": "Prof. Dr.-Ing.",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Schulze",
+        "firstName": "Volker",
+        "eMail": "volker.schulze@kit.edu",
+        "title": "Prof. Dr.-Ing.",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Zanger",
+        "firstName": "Frederik",
+        "eMail": "frederik.zanger@kit.edu",
+        "title": "Prof. Dr.-Ing.",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "editors": [
+      {
+        "lastName": "Fuchs",
+        "firstName": "Karin",
+        "eMail": "karin.fuchs@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Schuster",
+        "firstName": "Lilia",
+        "eMail": "lilia.schuster@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "regStart": null,
+    "regEnd": null,
+    "ess": null,
+    "lss": null,
+    "units": [
+      {
+        "name": "KIT-Fakultät für Maschinenbau",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau"
+      },
+      {
+        "name": "Institut für Produktionstechnik",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau > Institut für Produktionstechnik"
+      }
+    ],
+    "isRelevantForEvaluation": false,
+    "teachingUnit": "LE Maschinenbau",
+    "hasEvaluationRequested": false,
+    "evaluationStatus": 0,
+    "bricks": [],
+    "createdBy": "Semesterübertrag",
+    "hasHeadings": false
+  },
+  {
+    "guid": "0x488DEC5ECE67448483868F488BB56A1B",
+    "title": "Qualitätsmanagement",
+    "titleEN": "Quality Management",
+    "isConfirmed": true,
+    "courseNumber": "2149667",
+    "type": "Vorlesung (V)",
+    "term": "WS 25/26",
+    "termCopyActive": true,
+    "iliasId": "2748233",
+    "format": "Präsenz/Online gemischt",
+    "onlineExam": null,
+    "examType": null,
+    "language": "Deutsch",
+    "canEdit": true,
+    "usesRecording": false,
+    "usesTranslator": false,
+    "notPublic": false,
+    "sws": 2.0,
+    "swsOld": "2",
+    "attendantNumber": 150,
+    "registrations": 0,
+    "publishedGrades": 0,
+    "prelimPublishedGrades": 0,
+    "totalGrades": 0,
+    "appointments": [
+      {
+        "rooms": [
+          "50.35 Hörsaal am Fasanengarten  (HS a.F.)"
+        ],
+        "startDate": "2025-10-27T09:45:00",
+        "endDate": "2026-02-16T11:15:00",
+        "periodScheme": 7
+      }
+    ],
+    "hasAppointment": true,
+    "sortAppointment": "2025-10-27T09:45:00",
+    "lecturers": [
+      {
+        "lastName": "Lanza",
+        "firstName": "Gisela",
+        "eMail": "gisela.lanza@kit.edu",
+        "title": "Prof. Dr.-Ing.",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Benfer",
+        "firstName": "Martin",
+        "eMail": "martin.benfer@kit.edu",
+        "title": "Dr.-Ing.",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "editors": [
+      {
+        "lastName": "Fuchs",
+        "firstName": "Karin",
+        "eMail": "karin.fuchs@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Schuster",
+        "firstName": "Lilia",
+        "eMail": "lilia.schuster@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "regStart": null,
+    "regEnd": null,
+    "ess": null,
+    "lss": null,
+    "units": [
+      {
+        "name": "KIT-Fakultät für Maschinenbau",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau"
+      },
+      {
+        "name": "Institut für Produktionstechnik",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau > Institut für Produktionstechnik"
+      }
+    ],
+    "isRelevantForEvaluation": true,
+    "teachingUnit": "LE Maschinenbau",
+    "hasEvaluationRequested": false,
+    "evaluationStatus": 0,
+    "bricks": [
+      "T-MACH-102107",
+      "T-MACH-112586"
+    ],
+    "createdBy": "Semesterübertrag",
+    "hasHeadings": false
+  },
+  {
+    "guid": "0x66210DF58CB24A0E8EB46618A7E6E778",
+    "title": "Produkt- und Produktionskonzepte für moderne Automobile",
+    "titleEN": "Product- and Production-Concepts for modern Automobiles",
+    "isConfirmed": true,
+    "courseNumber": "2149670",
+    "type": "Vorlesung (V)",
+    "term": "WS 25/26",
+    "termCopyActive": true,
+    "iliasId": "2748193",
+    "format": "Präsenz/Online gemischt",
+    "onlineExam": null,
+    "examType": null,
+    "language": "Deutsch",
+    "canEdit": true,
+    "usesRecording": false,
+    "usesTranslator": false,
+    "notPublic": false,
+    "sws": 2.0,
+    "swsOld": "2",
+    "attendantNumber": 100,
+    "registrations": 0,
+    "publishedGrades": 0,
+    "prelimPublishedGrades": 0,
+    "totalGrades": 0,
+    "appointments": [],
+    "hasAppointment": false,
+    "sortAppointment": null,
+    "lecturers": [
+      {
+        "lastName": "Steegmüller",
+        "firstName": "Dieter",
+        "eMail": "dieter.steegmueller@kit.edu",
+        "title": "Dr.",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Kienzle",
+        "firstName": "Stefan",
+        "eMail": "stefan.kienzle@kit.edu",
+        "title": "Dr.",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "editors": [
+      {
+        "lastName": "Fuchs",
+        "firstName": "Karin",
+        "eMail": "karin.fuchs@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Schuster",
+        "firstName": "Lilia",
+        "eMail": "lilia.schuster@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "regStart": null,
+    "regEnd": null,
+    "ess": null,
+    "lss": null,
+    "units": [
+      {
+        "name": "KIT-Fakultät für Maschinenbau",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau"
+      },
+      {
+        "name": "Institut für Produktionstechnik",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau > Institut für Produktionstechnik"
+      }
+    ],
+    "isRelevantForEvaluation": true,
+    "teachingUnit": "LE Maschinenbau",
+    "hasEvaluationRequested": false,
+    "evaluationStatus": 0,
+    "bricks": [
+      "T-MACH-105166",
+      "T-MACH-110318"
+    ],
+    "createdBy": "Semesterübertrag",
+    "hasHeadings": false
+  },
+  {
+    "guid": "0x4B9B0A8B028E4C47911AEB1603A35EC4",
+    "title": "Additive Fertigung metallischer Bauteile",
+    "titleEN": "Additive Manufacturing of Metallic Components",
+    "isConfirmed": true,
+    "courseNumber": "2149671",
+    "type": "Vorlesung (V)",
+    "term": "WS 25/26",
+    "termCopyActive": true,
+    "iliasId": "2748234",
+    "format": "Präsenz",
+    "onlineExam": null,
+    "examType": null,
+    "language": "Deutsch",
+    "canEdit": true,
+    "usesRecording": false,
+    "usesTranslator": false,
+    "notPublic": false,
+    "sws": 2.0,
+    "swsOld": "",
+    "attendantNumber": 150,
+    "registrations": 0,
+    "publishedGrades": 0,
+    "prelimPublishedGrades": 0,
+    "totalGrades": 0,
+    "appointments": [
+      {
+        "rooms": [
+          "10.91 Ferdinand-Redtenbacher-Hörsaal"
+        ],
+        "startDate": "2025-10-28T08:00:00",
+        "endDate": "2026-02-17T09:30:00",
+        "periodScheme": 7
+      }
+    ],
+    "hasAppointment": true,
+    "sortAppointment": "2025-10-28T08:00:00",
+    "lecturers": [
+      {
+        "lastName": "Zanger",
+        "firstName": "Frederik",
+        "eMail": "frederik.zanger@kit.edu",
+        "title": "Prof. Dr.-Ing.",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "editors": [
+      {
+        "lastName": "Fuchs",
+        "firstName": "Karin",
+        "eMail": "karin.fuchs@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Schuster",
+        "firstName": "Lilia",
+        "eMail": "lilia.schuster@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "regStart": null,
+    "regEnd": null,
+    "ess": null,
+    "lss": null,
+    "units": [
+      {
+        "name": "KIT-Fakultät für Maschinenbau",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau"
+      },
+      {
+        "name": "Institut für Produktionstechnik",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau > Institut für Produktionstechnik"
+      }
+    ],
+    "isRelevantForEvaluation": true,
+    "teachingUnit": "LE Maschinenbau",
+    "hasEvaluationRequested": false,
+    "evaluationStatus": 0,
+    "bricks": [
+      "T-MACH-113985",
+      "T-MACH-114019"
+    ],
+    "createdBy": "Langmann-Rutkowski, Eva",
+    "hasHeadings": false
+  },
+  {
+    "guid": "0x4969532571AB4F228A892FE5FAB0B1E2",
+    "title": "Prozessentwicklung für die spanende Herstellung metallischer Bauteile",
+    "titleEN": "Process Design for Machining of Metallic Components",
+    "isConfirmed": true,
+    "courseNumber": "2149672",
+    "type": "Vorlesung (V)",
+    "term": "WS 25/26",
+    "termCopyActive": true,
+    "iliasId": "2743487",
+    "format": "Präsenz",
+    "onlineExam": null,
+    "examType": null,
+    "language": "Deutsch",
+    "canEdit": true,
+    "usesRecording": false,
+    "usesTranslator": false,
+    "notPublic": false,
+    "sws": 2.0,
+    "swsOld": "",
+    "attendantNumber": 150,
+    "registrations": 0,
+    "publishedGrades": 0,
+    "prelimPublishedGrades": 0,
+    "totalGrades": 0,
+    "appointments": [
+      {
+        "rooms": [
+          "10.21 Gottlieb-Daimler-Hörsaal"
+        ],
+        "startDate": "2025-10-27T08:00:00",
+        "endDate": "2026-02-16T09:30:00",
+        "periodScheme": 7
+      }
+    ],
+    "hasAppointment": true,
+    "sortAppointment": "2025-10-27T08:00:00",
+    "lecturers": [
+      {
+        "lastName": "Schulze",
+        "firstName": "Volker",
+        "eMail": "volker.schulze@kit.edu",
+        "title": "Prof. Dr.-Ing.",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "editors": [
+      {
+        "lastName": "Fuchs",
+        "firstName": "Karin",
+        "eMail": "karin.fuchs@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Schuster",
+        "firstName": "Lilia",
+        "eMail": "lilia.schuster@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "regStart": null,
+    "regEnd": null,
+    "ess": null,
+    "lss": null,
+    "units": [
+      {
+        "name": "KIT-Fakultät für Maschinenbau",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau"
+      },
+      {
+        "name": "Institut für Produktionstechnik",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau > Institut für Produktionstechnik"
+      }
+    ],
+    "isRelevantForEvaluation": true,
+    "teachingUnit": "LE Maschinenbau",
+    "hasEvaluationRequested": false,
+    "evaluationStatus": 0,
+    "bricks": [
+      "T-MACH-114058"
+    ],
+    "createdBy": "Langmann-Rutkowski, Eva",
+    "hasHeadings": false
+  },
+  {
+    "guid": "0xD95A7787834A453EAAF938A4C2098EAB",
+    "title": "Project Course Machining of Metallic Components: Process Design and Production",
+    "titleEN": "Project Course Machining of Metallic Components: Process Design and Production",
+    "isConfirmed": true,
+    "courseNumber": "2149673",
+    "type": "Praktikum (P)",
+    "term": "WS 25/26",
+    "termCopyActive": true,
+    "iliasId": "2748237",
+    "format": "Präsenz",
+    "onlineExam": null,
+    "examType": null,
+    "language": "Englisch",
+    "canEdit": true,
+    "usesRecording": false,
+    "usesTranslator": false,
+    "notPublic": false,
+    "sws": 2.0,
+    "swsOld": "",
+    "attendantNumber": 150,
+    "registrations": 0,
+    "publishedGrades": 0,
+    "prelimPublishedGrades": 0,
+    "totalGrades": 0,
+    "appointments": [
+      {
+        "rooms": [
+          "10.91 Ferdinand-Redtenbacher-Hörsaal"
+        ],
+        "startDate": "2025-10-29T15:45:00",
+        "endDate": "2026-02-18T17:15:00",
+        "periodScheme": 7
+      }
+    ],
+    "hasAppointment": true,
+    "sortAppointment": "2025-10-29T15:45:00",
+    "lecturers": [
+      {
+        "lastName": "Schulze",
+        "firstName": "Volker",
+        "eMail": "volker.schulze@kit.edu",
+        "title": "Prof. Dr.-Ing.",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "editors": [
+      {
+        "lastName": "Fuchs",
+        "firstName": "Karin",
+        "eMail": "karin.fuchs@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Schuster",
+        "firstName": "Lilia",
+        "eMail": "lilia.schuster@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "regStart": null,
+    "regEnd": null,
+    "ess": null,
+    "lss": null,
+    "units": [
+      {
+        "name": "KIT-Fakultät für Elektrotechnik und Informationstechnik",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Elektrotechnik und Informationstechnik"
+      },
+      {
+        "name": "KIT-Fakultät für Maschinenbau",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau"
+      }
+    ],
+    "isRelevantForEvaluation": true,
+    "teachingUnit": "LE Maschinenbau",
+    "hasEvaluationRequested": false,
+    "evaluationStatus": 0,
+    "bricks": [
+      "T-MACH-114124",
+      "T-MACH-114142"
+    ],
+    "createdBy": "Langmann-Rutkowski, Eva",
+    "hasHeadings": false
+  },
+  {
+    "guid": "0xA811D9EEABBB4616AEEF634FF64A9520",
+    "title": "Übersicht Fertigungstechnologien für Wirtschaftsingenieure",
+    "titleEN": "Overview of ManufacturingTechnologies for Industrial Engineers",
+    "isConfirmed": true,
+    "courseNumber": "2149674",
+    "type": "Vorlesung (V)",
+    "term": "WS 25/26",
+    "termCopyActive": true,
+    "iliasId": "2748241",
+    "format": "Präsenz",
+    "onlineExam": null,
+    "examType": null,
+    "language": "Deutsch",
+    "canEdit": true,
+    "usesRecording": false,
+    "usesTranslator": false,
+    "notPublic": false,
+    "sws": 1.0,
+    "swsOld": "",
+    "attendantNumber": 30,
+    "registrations": 0,
+    "publishedGrades": 0,
+    "prelimPublishedGrades": 0,
+    "totalGrades": 0,
+    "appointments": [
+      {
+        "rooms": [
+          "50.19 Seminarraum 1"
+        ],
+        "startDate": "2025-11-11T14:00:00",
+        "endDate": "2025-11-11T17:00:00",
+        "periodScheme": 1
+      },
+      {
+        "rooms": [
+          "50.19 Seminarraum 1"
+        ],
+        "startDate": "2025-11-12T14:00:00",
+        "endDate": "2025-11-12T17:00:00",
+        "periodScheme": 1
+      }
+    ],
+    "hasAppointment": true,
+    "sortAppointment": "2025-11-11T14:00:00",
+    "lecturers": [
+      {
+        "lastName": "Schulze",
+        "firstName": "Volker",
+        "eMail": "volker.schulze@kit.edu",
+        "title": "Prof. Dr.-Ing.",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "editors": [
+      {
+        "lastName": "Schuster",
+        "firstName": "Lilia",
+        "eMail": "lilia.schuster@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Fuchs",
+        "firstName": "Karin",
+        "eMail": "karin.fuchs@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "regStart": null,
+    "regEnd": null,
+    "ess": null,
+    "lss": null,
+    "units": [
+      {
+        "name": "KIT-Fakultät für Maschinenbau",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau"
+      },
+      {
+        "name": "Institut für Produktionstechnik",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau > Institut für Produktionstechnik"
+      }
+    ],
+    "isRelevantForEvaluation": true,
+    "teachingUnit": "LE Maschinenbau",
+    "hasEvaluationRequested": false,
+    "evaluationStatus": 0,
+    "bricks": [
+      "T-MACH-114686"
+    ],
+    "createdBy": "Langmann-Rutkowski, Eva",
+    "hasHeadings": false
+  },
+  {
+    "guid": "0x48643616BC11411B83B514461D7F2979",
+    "title": "Digitalization from Product Concept to Production",
+    "titleEN": "Digitalization from Product Concept to Production",
+    "isConfirmed": true,
+    "courseNumber": "2149702",
+    "type": "Vorlesung (V)",
+    "term": "WS 25/26",
+    "termCopyActive": true,
+    "iliasId": "2748243",
+    "format": "Präsenz",
+    "onlineExam": null,
+    "examType": null,
+    "language": "Englisch",
+    "canEdit": true,
+    "usesRecording": false,
+    "usesTranslator": false,
+    "notPublic": false,
+    "sws": 2.0,
+    "swsOld": "2",
+    "attendantNumber": 30,
+    "registrations": 0,
+    "publishedGrades": 0,
+    "prelimPublishedGrades": 0,
+    "totalGrades": 0,
+    "appointments": [
+      {
+        "rooms": [
+          "50.41 Seminarraum 045/046"
+        ],
+        "startDate": "2025-10-31T09:45:00",
+        "endDate": "2026-02-20T11:15:00",
+        "periodScheme": 7
+      }
+    ],
+    "hasAppointment": true,
+    "sortAppointment": "2025-10-31T09:45:00",
+    "lecturers": [
+      {
+        "lastName": "Wawerla",
+        "firstName": "Marc",
+        "eMail": "marc.wawerla@kit.edu",
+        "title": "Dr.-Ing.",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "editors": [
+      {
+        "lastName": "Fuchs",
+        "firstName": "Karin",
+        "eMail": "karin.fuchs@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Schuster",
+        "firstName": "Lilia",
+        "eMail": "lilia.schuster@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "regStart": null,
+    "regEnd": null,
+    "ess": null,
+    "lss": null,
+    "units": [
+      {
+        "name": "KIT-Fakultät für Maschinenbau",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau"
+      },
+      {
+        "name": "Institut für Produktionstechnik",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau > Institut für Produktionstechnik"
+      }
+    ],
+    "isRelevantForEvaluation": true,
+    "teachingUnit": "LE Maschinenbau",
+    "hasEvaluationRequested": false,
+    "evaluationStatus": 0,
+    "bricks": [
+      "T-MACH-110176",
+      "T-MACH-113647"
+    ],
+    "createdBy": "Semesterübertrag",
+    "hasHeadings": false
+  },
+  {
+    "guid": "0x42A372A1FF3E4493BE628390D7CF9A9E",
+    "title": "Werkzeugmaschinen und hochpräzise Fertigungssysteme",
+    "titleEN": "Machine Tools and High-Precision Manufacturing Systems",
+    "isConfirmed": true,
+    "courseNumber": "2149910",
+    "type": "Vorlesung / Übung (VÜ)",
+    "term": "WS 25/26",
+    "termCopyActive": true,
+    "iliasId": "2748246",
+    "format": "Präsenz",
+    "onlineExam": null,
+    "examType": null,
+    "language": "Deutsch",
+    "canEdit": true,
+    "usesRecording": false,
+    "usesTranslator": false,
+    "notPublic": false,
+    "sws": 6.0,
+    "swsOld": "6",
+    "attendantNumber": 150,
+    "registrations": 0,
+    "publishedGrades": 0,
+    "prelimPublishedGrades": 0,
+    "totalGrades": 0,
+    "appointments": [
+      {
+        "rooms": [
+          "10.91 Ferdinand-Redtenbacher-Hörsaal"
+        ],
+        "startDate": "2025-10-27T08:00:00",
+        "endDate": "2026-02-16T09:30:00",
+        "periodScheme": 7
+      },
+      {
+        "rooms": [
+          "10.91 Ferdinand-Redtenbacher-Hörsaal"
+        ],
+        "startDate": "2025-10-29T08:00:00",
+        "endDate": "2026-02-18T09:30:00",
+        "periodScheme": 7
+      },
+      {
+        "rooms": [
+          "10.91 Ferdinand-Redtenbacher-Hörsaal"
+        ],
+        "startDate": "2025-10-30T08:00:00",
+        "endDate": "2026-02-19T09:30:00",
+        "periodScheme": 7
+      }
+    ],
+    "hasAppointment": true,
+    "sortAppointment": "2025-10-27T08:00:00",
+    "lecturers": [
+      {
+        "lastName": "Fleischer",
+        "firstName": "Jürgen",
+        "eMail": "juergen.fleischer@kit.edu",
+        "title": "Prof. Dr.-Ing.",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "editors": [
+      {
+        "lastName": "Fuchs",
+        "firstName": "Karin",
+        "eMail": "karin.fuchs@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Schuster",
+        "firstName": "Lilia",
+        "eMail": "lilia.schuster@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "regStart": null,
+    "regEnd": null,
+    "ess": null,
+    "lss": null,
+    "units": [
+      {
+        "name": "KIT-Fakultät für Maschinenbau",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau"
+      },
+      {
+        "name": "Institut für Produktionstechnik",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau > Institut für Produktionstechnik"
+      },
+      {
+        "name": "KIT-Fakultät für Wirtschaftswissenschaften",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Wirtschaftswissenschaften"
+      }
+    ],
+    "isRelevantForEvaluation": true,
+    "teachingUnit": "LE Maschinenbau",
+    "hasEvaluationRequested": false,
+    "evaluationStatus": 0,
+    "bricks": [
+      "T-MACH-102158",
+      "T-MACH-109055",
+      "T-MACH-110962",
+      "T-MACH-110963"
+    ],
+    "createdBy": "Semesterübertrag",
+    "hasHeadings": false
+  },
+  {
+    "guid": "0x05527C646F764D7ABEAA2782968EEE67",
+    "title": "Seminar Entwicklung von automatisierten Produktionsanlagen",
+    "titleEN": "Seminar Development of Automated Production Systems",
+    "isConfirmed": true,
+    "courseNumber": "2149911",
+    "type": "Seminar (S)",
+    "term": "WS 25/26",
+    "termCopyActive": true,
+    "iliasId": "2748247",
+    "format": "Präsenz",
+    "onlineExam": null,
+    "examType": null,
+    "language": "Deutsch",
+    "canEdit": true,
+    "usesRecording": false,
+    "usesTranslator": false,
+    "notPublic": false,
+    "sws": 2.0,
+    "swsOld": "",
+    "attendantNumber": 20,
+    "registrations": 0,
+    "publishedGrades": 0,
+    "prelimPublishedGrades": 0,
+    "totalGrades": 0,
+    "appointments": [
+      {
+        "rooms": [
+          "70.41 Forschungsfabrik*"
+        ],
+        "startDate": "2025-10-28T08:00:00",
+        "endDate": "2025-10-28T17:15:00",
+        "periodScheme": 1
+      },
+      {
+        "rooms": [
+          "70.41 Forschungsfabrik*"
+        ],
+        "startDate": "2025-11-04T08:00:00",
+        "endDate": "2025-11-04T17:15:00",
+        "periodScheme": 1
+      }
+    ],
+    "hasAppointment": true,
+    "sortAppointment": "2025-10-28T08:00:00",
+    "lecturers": [
+      {
+        "lastName": "Fleischer",
+        "firstName": "Jürgen",
+        "eMail": "juergen.fleischer@kit.edu",
+        "title": "Prof. Dr.-Ing.",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "editors": [
+      {
+        "lastName": "Fuchs",
+        "firstName": "Karin",
+        "eMail": "karin.fuchs@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Schuster",
+        "firstName": "Lilia",
+        "eMail": "lilia.schuster@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "regStart": null,
+    "regEnd": null,
+    "ess": null,
+    "lss": null,
+    "units": [
+      {
+        "name": "KIT-Fakultät für Maschinenbau",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau"
+      },
+      {
+        "name": "Institut für Produktionstechnik",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau > Institut für Produktionstechnik"
+      }
+    ],
+    "isRelevantForEvaluation": false,
+    "teachingUnit": "LE Maschinenbau",
+    "hasEvaluationRequested": false,
+    "evaluationStatus": 0,
+    "bricks": [
+      "T-MACH-113999"
+    ],
+    "createdBy": "Langmann-Rutkowski, Eva",
+    "hasHeadings": false
+  },
+  {
+    "guid": "0xF7E6C985F2CF456EBFD401A49253A45D",
+    "title": "Künstliche Intelligenz in der Produktion",
+    "titleEN": "Artificial Intelligence in Production",
+    "isConfirmed": true,
+    "courseNumber": "2149921",
+    "type": "Vorlesung (V)",
+    "term": "WS 25/26",
+    "termCopyActive": true,
+    "iliasId": "2748252",
+    "format": "Präsenz",
+    "onlineExam": null,
+    "examType": null,
+    "language": "Deutsch",
+    "canEdit": true,
+    "usesRecording": false,
+    "usesTranslator": false,
+    "notPublic": false,
+    "sws": 2.0,
+    "swsOld": "2",
+    "attendantNumber": 100,
+    "registrations": 0,
+    "publishedGrades": 0,
+    "prelimPublishedGrades": 0,
+    "totalGrades": 0,
+    "appointments": [
+      {
+        "rooms": [
+          "20.40 Egon-Eiermann-Hörsaal"
+        ],
+        "startDate": "2025-10-31T14:00:00",
+        "endDate": "2026-02-20T15:30:00",
+        "periodScheme": 7
+      }
+    ],
+    "hasAppointment": true,
+    "sortAppointment": "2025-10-31T14:00:00",
+    "lecturers": [
+      {
+        "lastName": "Fleischer",
+        "firstName": "Jürgen",
+        "eMail": "juergen.fleischer@kit.edu",
+        "title": "Prof. Dr.-Ing.",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "editors": [
+      {
+        "lastName": "Fuchs",
+        "firstName": "Karin",
+        "eMail": "karin.fuchs@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Schuster",
+        "firstName": "Lilia",
+        "eMail": "lilia.schuster@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "regStart": null,
+    "regEnd": null,
+    "ess": null,
+    "lss": null,
+    "units": [
+      {
+        "name": "KIT-Fakultät für Maschinenbau",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau"
+      },
+      {
+        "name": "Institut für Produktionstechnik",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau > Institut für Produktionstechnik"
+      }
+    ],
+    "isRelevantForEvaluation": true,
+    "teachingUnit": "LE Maschinenbau",
+    "hasEvaluationRequested": false,
+    "evaluationStatus": 0,
+    "bricks": [
+      "T-MACH-112115",
+      "T-MACH-112970"
+    ],
+    "createdBy": "Semesterübertrag",
+    "hasHeadings": false
+  },
+  {
+    "guid": "0x438383690AEC4C84AB90944DE80EB528",
+    "title": "Professorensprechstunde",
+    "titleEN": "",
+    "isConfirmed": true,
+    "courseNumber": "2151639",
+    "type": "Sprechstunde (Sprechst.)",
+    "term": "WS 25/26",
+    "termCopyActive": true,
+    "iliasId": "",
+    "format": "Präsenz/Online gemischt",
+    "onlineExam": null,
+    "examType": null,
+    "language": "Deutsch",
+    "canEdit": true,
+    "usesRecording": false,
+    "usesTranslator": false,
+    "notPublic": false,
+    "sws": null,
+    "swsOld": "",
+    "attendantNumber": null,
+    "registrations": 0,
+    "publishedGrades": 0,
+    "prelimPublishedGrades": 0,
+    "totalGrades": 0,
+    "appointments": [],
+    "hasAppointment": false,
+    "sortAppointment": null,
+    "lecturers": [
+      {
+        "lastName": "Fleischer",
+        "firstName": "Jürgen",
+        "eMail": "juergen.fleischer@kit.edu",
+        "title": "Prof. Dr.-Ing.",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "editors": [
+      {
+        "lastName": "Fuchs",
+        "firstName": "Karin",
+        "eMail": "karin.fuchs@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Schuster",
+        "firstName": "Lilia",
+        "eMail": "lilia.schuster@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "regStart": null,
+    "regEnd": null,
+    "ess": null,
+    "lss": null,
+    "units": [
+      {
+        "name": "KIT-Fakultät für Maschinenbau",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau"
+      },
+      {
+        "name": "Institut für Produktionstechnik",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau > Institut für Produktionstechnik"
+      }
+    ],
+    "isRelevantForEvaluation": false,
+    "teachingUnit": "LE Maschinenbau",
+    "hasEvaluationRequested": false,
+    "evaluationStatus": 0,
+    "bricks": [],
+    "createdBy": "Semesterübertrag",
+    "hasHeadings": false
+  },
+  {
+    "guid": "0xF2B0577F2D51454796A166B2ED7F49A0",
+    "title": "Professorensprechstunde",
+    "titleEN": "Professor's consultation hours",
+    "isConfirmed": true,
+    "courseNumber": "2151640",
+    "type": "Sprechstunde (Sprechst.)",
+    "term": "WS 25/26",
+    "termCopyActive": true,
+    "iliasId": "",
+    "format": "Präsenz/Online gemischt",
+    "onlineExam": null,
+    "examType": null,
+    "language": "Deutsch",
+    "canEdit": true,
+    "usesRecording": false,
+    "usesTranslator": false,
+    "notPublic": false,
+    "sws": null,
+    "swsOld": "",
+    "attendantNumber": 100,
+    "registrations": 0,
+    "publishedGrades": 0,
+    "prelimPublishedGrades": 0,
+    "totalGrades": 0,
+    "appointments": [],
+    "hasAppointment": false,
+    "sortAppointment": null,
+    "lecturers": [
+      {
+        "lastName": "Schulze",
+        "firstName": "Volker",
+        "eMail": "volker.schulze@kit.edu",
+        "title": "Prof. Dr.-Ing.",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "editors": [
+      {
+        "lastName": "Fuchs",
+        "firstName": "Karin",
+        "eMail": "karin.fuchs@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Schuster",
+        "firstName": "Lilia",
+        "eMail": "lilia.schuster@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "König",
+        "firstName": "Carolin",
+        "eMail": "carolin.koenig@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Guth",
+        "firstName": "Stefan",
+        "eMail": "stefan.guth@kit.edu",
+        "title": "Dr.-Ing.",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "regStart": null,
+    "regEnd": null,
+    "ess": null,
+    "lss": null,
+    "units": [
+      {
+        "name": "KIT-Fakultät für Maschinenbau",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau"
+      },
+      {
+        "name": "Werkstoffkunde",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau > Institut für Angewandte Materialien > Werkstoffkunde"
+      },
+      {
+        "name": "Institut für Produktionstechnik",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau > Institut für Produktionstechnik"
+      }
+    ],
+    "isRelevantForEvaluation": false,
+    "teachingUnit": "LE Maschinenbau",
+    "hasEvaluationRequested": false,
+    "evaluationStatus": 0,
+    "bricks": [],
+    "createdBy": "Semesterübertrag",
+    "hasHeadings": false
+  },
+  {
+    "guid": "0x0740471D944548EAB3A9DA7C8249E3F2",
+    "title": "Sprechstunde (Lehre am wbk)",
+    "titleEN": "",
+    "isConfirmed": true,
+    "courseNumber": "2151641",
+    "type": "Sprechstunde (Sprechst.)",
+    "term": "WS 25/26",
+    "termCopyActive": true,
+    "iliasId": "",
+    "format": "Präsenz/Online gemischt",
+    "onlineExam": null,
+    "examType": null,
+    "language": "Deutsch",
+    "canEdit": true,
+    "usesRecording": false,
+    "usesTranslator": false,
+    "notPublic": false,
+    "sws": null,
+    "swsOld": "",
+    "attendantNumber": null,
+    "registrations": 0,
+    "publishedGrades": 0,
+    "prelimPublishedGrades": 0,
+    "totalGrades": 0,
+    "appointments": [],
+    "hasAppointment": false,
+    "sortAppointment": null,
+    "lecturers": [
+      {
+        "lastName": "Schuster",
+        "firstName": "Lilia",
+        "eMail": "lilia.schuster@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "editors": [
+      {
+        "lastName": "Fuchs",
+        "firstName": "Karin",
+        "eMail": "karin.fuchs@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "regStart": null,
+    "regEnd": null,
+    "ess": null,
+    "lss": null,
+    "units": [
+      {
+        "name": "KIT-Fakultät für Maschinenbau",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau"
+      },
+      {
+        "name": "Institut für Produktionstechnik",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau > Institut für Produktionstechnik"
+      }
+    ],
+    "isRelevantForEvaluation": false,
+    "teachingUnit": "LE Maschinenbau",
+    "hasEvaluationRequested": false,
+    "evaluationStatus": 0,
+    "bricks": [],
+    "createdBy": "Semesterübertrag",
+    "hasHeadings": false
+  },
+  {
+    "guid": "0x5551C0E27B564CA18CE34CC8469AD302",
+    "title": "Professorensprechstunde",
+    "titleEN": "",
+    "isConfirmed": true,
+    "courseNumber": "2151642",
+    "type": "Sprechstunde (Sprechst.)",
+    "term": "WS 25/26",
+    "termCopyActive": true,
+    "iliasId": "",
+    "format": "Präsenz/Online gemischt",
+    "onlineExam": null,
+    "examType": null,
+    "language": "Deutsch",
+    "canEdit": true,
+    "usesRecording": false,
+    "usesTranslator": false,
+    "notPublic": false,
+    "sws": null,
+    "swsOld": "",
+    "attendantNumber": null,
+    "registrations": 0,
+    "publishedGrades": 0,
+    "prelimPublishedGrades": 0,
+    "totalGrades": 0,
+    "appointments": [],
+    "hasAppointment": false,
+    "sortAppointment": null,
+    "lecturers": [
+      {
+        "lastName": "Lanza",
+        "firstName": "Gisela",
+        "eMail": "gisela.lanza@kit.edu",
+        "title": "Prof. Dr.-Ing.",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "editors": [
+      {
+        "lastName": "Fuchs",
+        "firstName": "Karin",
+        "eMail": "karin.fuchs@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Schuster",
+        "firstName": "Lilia",
+        "eMail": "lilia.schuster@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "regStart": null,
+    "regEnd": null,
+    "ess": null,
+    "lss": null,
+    "units": [
+      {
+        "name": "KIT-Fakultät für Maschinenbau",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau"
+      },
+      {
+        "name": "Institut für Produktionstechnik",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau > Institut für Produktionstechnik"
+      }
+    ],
+    "isRelevantForEvaluation": false,
+    "teachingUnit": "LE Maschinenbau",
+    "hasEvaluationRequested": false,
+    "evaluationStatus": 0,
+    "bricks": [],
+    "createdBy": "Semesterübertrag",
+    "hasHeadings": false
+  },
+  {
+    "guid": "0x0F5996A3AD604281A482D31168B063B9",
+    "title": "Seminar Data-Mining in der Produktion",
+    "titleEN": "Seminar Data Mining in Production",
+    "isConfirmed": true,
+    "courseNumber": "2151643",
+    "type": "Seminar (S)",
+    "term": "WS 25/26",
+    "termCopyActive": true,
+    "iliasId": "2748253",
+    "format": "Präsenz",
+    "onlineExam": null,
+    "examType": null,
+    "language": "Deutsch",
+    "canEdit": true,
+    "usesRecording": false,
+    "usesTranslator": false,
+    "notPublic": false,
+    "sws": 2.0,
+    "swsOld": "2",
+    "attendantNumber": 12,
+    "registrations": 0,
+    "publishedGrades": 0,
+    "prelimPublishedGrades": 0,
+    "totalGrades": 0,
+    "appointments": [],
+    "hasAppointment": false,
+    "sortAppointment": null,
+    "lecturers": [
+      {
+        "lastName": "Lanza",
+        "firstName": "Gisela",
+        "eMail": "gisela.lanza@kit.edu",
+        "title": "Prof. Dr.-Ing.",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "editors": [
+      {
+        "lastName": "Fuchs",
+        "firstName": "Karin",
+        "eMail": "karin.fuchs@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Schuster",
+        "firstName": "Lilia",
+        "eMail": "lilia.schuster@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "regStart": null,
+    "regEnd": null,
+    "ess": null,
+    "lss": null,
+    "units": [
+      {
+        "name": "KIT-Fakultät für Maschinenbau",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau"
+      },
+      {
+        "name": "Institut für Produktionstechnik",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau > Institut für Produktionstechnik"
+      }
+    ],
+    "isRelevantForEvaluation": false,
+    "teachingUnit": "LE Maschinenbau",
+    "hasEvaluationRequested": false,
+    "evaluationStatus": 0,
+    "bricks": [
+      "T-MACH-108737"
+    ],
+    "createdBy": "Semesterübertrag",
+    "hasHeadings": false
+  },
+  {
+    "guid": "0x46A6B845339549179D1226172473B7B2",
+    "title": "Professorensprechstunde",
+    "titleEN": "",
+    "isConfirmed": true,
+    "courseNumber": "2151645",
+    "type": "Sprechstunde (Sprechst.)",
+    "term": "WS 25/26",
+    "termCopyActive": true,
+    "iliasId": "",
+    "format": "Präsenz/Online gemischt",
+    "onlineExam": null,
+    "examType": null,
+    "language": "",
+    "canEdit": true,
+    "usesRecording": false,
+    "usesTranslator": false,
+    "notPublic": false,
+    "sws": null,
+    "swsOld": "",
+    "attendantNumber": 1,
+    "registrations": 0,
+    "publishedGrades": 0,
+    "prelimPublishedGrades": 0,
+    "totalGrades": 0,
+    "appointments": [],
+    "hasAppointment": false,
+    "sortAppointment": null,
+    "lecturers": [
+      {
+        "lastName": "Zanger",
+        "firstName": "Frederik",
+        "eMail": "frederik.zanger@kit.edu",
+        "title": "Prof. Dr.-Ing.",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "editors": [
+      {
+        "lastName": "Fuchs",
+        "firstName": "Karin",
+        "eMail": "karin.fuchs@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Schuster",
+        "firstName": "Lilia",
+        "eMail": "lilia.schuster@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "regStart": null,
+    "regEnd": null,
+    "ess": null,
+    "lss": null,
+    "units": [
+      {
+        "name": "KIT-Fakultät für Maschinenbau",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau"
+      },
+      {
+        "name": "Institut für Produktionstechnik",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau > Institut für Produktionstechnik"
+      }
+    ],
+    "isRelevantForEvaluation": false,
+    "teachingUnit": "LE Maschinenbau",
+    "hasEvaluationRequested": false,
+    "evaluationStatus": 0,
+    "bricks": [],
+    "createdBy": "Semesterübertrag",
+    "hasHeadings": false
+  },
+  {
+    "guid": "0x574026219B5243489E9521D2D11594E2",
+    "title": "Production Operations Management",
+    "titleEN": "Production Operations Management",
+    "isConfirmed": true,
+    "courseNumber": "3118031",
+    "type": "Vorlesung / Übung (VÜ)",
+    "term": "WS 25/26",
+    "termCopyActive": true,
+    "iliasId": "",
+    "format": "Präsenz",
+    "onlineExam": null,
+    "examType": null,
+    "language": "Englisch",
+    "canEdit": true,
+    "usesRecording": false,
+    "usesTranslator": false,
+    "notPublic": false,
+    "sws": 3.0,
+    "swsOld": "3",
+    "attendantNumber": 50,
+    "registrations": 0,
+    "publishedGrades": 0,
+    "prelimPublishedGrades": 0,
+    "totalGrades": 0,
+    "appointments": [],
+    "hasAppointment": false,
+    "sortAppointment": null,
+    "lecturers": [
+      {
+        "lastName": "Furmans",
+        "firstName": "Kai",
+        "eMail": "kai.furmans@kit.edu",
+        "title": "Prof. Dr.-Ing.",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Lanza",
+        "firstName": "Gisela",
+        "eMail": "gisela.lanza@kit.edu",
+        "title": "Prof. Dr.-Ing.",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "editors": [
+      {
+        "lastName": "Baumann",
+        "firstName": "Marion",
+        "eMail": "marion.baumann@kit.edu",
+        "title": "Dr.-Ing.",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Mittwollen",
+        "firstName": "Martin",
+        "eMail": "martin.mittwollen@kit.edu",
+        "title": "Dr.-Ing.",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Azka",
+        "firstName": "Azman",
+        "eMail": "azman.azka@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Hoffmann",
+        "firstName": "Etienne",
+        "eMail": "etienne.hoffmann@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Kaefer",
+        "firstName": "Jacqueline",
+        "eMail": "jacqueline.kaefer@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Fuchs",
+        "firstName": "Karin",
+        "eMail": "karin.fuchs@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Schuster",
+        "firstName": "Lilia",
+        "eMail": "lilia.schuster@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Weindel",
+        "firstName": "Sören Arne",
+        "eMail": "soeren.weindel@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "regStart": null,
+    "regEnd": null,
+    "ess": null,
+    "lss": null,
+    "units": [
+      {
+        "name": "KIT-Fakultät für Maschinenbau",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau"
+      },
+      {
+        "name": "Institut für Fördertechnik und Logistiksysteme",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau > Institut für Fördertechnik und Logistiksysteme"
+      },
+      {
+        "name": "Institut für Produktionstechnik",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau > Institut für Produktionstechnik"
+      }
+    ],
+    "isRelevantForEvaluation": true,
+    "teachingUnit": "LE Maschinenbau",
+    "hasEvaluationRequested": true,
+    "evaluationStatus": 1,
+    "bricks": [
+      "T-MACH-110327",
+      "T-MACH-112796"
+    ],
+    "createdBy": "Langmann-Rutkowski, Eva",
+    "hasHeadings": false
+  },
+  {
+    "guid": "0x354843738C6A4477A67B3E2DCBA524E1",
+    "title": "Production Operations Management-Project",
+    "titleEN": "Production Operations Management-Project",
+    "isConfirmed": true,
+    "courseNumber": "3118032",
+    "type": "Projekt (PRO)",
+    "term": "WS 25/26",
+    "termCopyActive": true,
+    "iliasId": "",
+    "format": "Präsenz/Online gemischt",
+    "onlineExam": null,
+    "examType": null,
+    "language": "Englisch",
+    "canEdit": true,
+    "usesRecording": false,
+    "usesTranslator": false,
+    "notPublic": false,
+    "sws": 1.0,
+    "swsOld": "1",
+    "attendantNumber": 30,
+    "registrations": 0,
+    "publishedGrades": 0,
+    "prelimPublishedGrades": 0,
+    "totalGrades": 0,
+    "appointments": [],
+    "hasAppointment": false,
+    "sortAppointment": null,
+    "lecturers": [
+      {
+        "lastName": "Furmans",
+        "firstName": "Kai",
+        "eMail": "kai.furmans@kit.edu",
+        "title": "Prof. Dr.-Ing.",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Lanza",
+        "firstName": "Gisela",
+        "eMail": "gisela.lanza@kit.edu",
+        "title": "Prof. Dr.-Ing.",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "editors": [
+      {
+        "lastName": "Baumann",
+        "firstName": "Marion",
+        "eMail": "marion.baumann@kit.edu",
+        "title": "Dr.-Ing.",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Mittwollen",
+        "firstName": "Martin",
+        "eMail": "martin.mittwollen@kit.edu",
+        "title": "Dr.-Ing.",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Azka",
+        "firstName": "Azman",
+        "eMail": "azman.azka@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Fuchs",
+        "firstName": "Karin",
+        "eMail": "karin.fuchs@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Schuster",
+        "firstName": "Lilia",
+        "eMail": "lilia.schuster@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Weindel",
+        "firstName": "Sören Arne",
+        "eMail": "soeren.weindel@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "regStart": null,
+    "regEnd": null,
+    "ess": null,
+    "lss": null,
+    "units": [
+      {
+        "name": "KIT-Fakultät für Maschinenbau",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau"
+      },
+      {
+        "name": "Institut für Fördertechnik und Logistiksysteme",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau > Institut für Fördertechnik und Logistiksysteme"
+      },
+      {
+        "name": "Institut für Produktionstechnik",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau > Institut für Produktionstechnik"
+      }
+    ],
+    "isRelevantForEvaluation": true,
+    "teachingUnit": "LE Maschinenbau",
+    "hasEvaluationRequested": false,
+    "evaluationStatus": 0,
+    "bricks": [
+      "T-MACH-110326"
+    ],
+    "createdBy": "Langmann-Rutkowski, Eva",
+    "hasHeadings": false
+  },
+  {
+    "guid": "0x7A809E6C99324070BC12398EEBC238CA",
+    "title": "Basics of Manufacturing Technology",
+    "titleEN": "Basics of Manufacturing Technology",
+    "isConfirmed": true,
+    "courseNumber": "3118092",
+    "type": "Vorlesung (V)",
+    "term": "WS 25/26",
+    "termCopyActive": true,
+    "iliasId": "2748255",
+    "format": "Präsenz",
+    "onlineExam": null,
+    "examType": null,
+    "language": "Englisch",
+    "canEdit": true,
+    "usesRecording": false,
+    "usesTranslator": false,
+    "notPublic": false,
+    "sws": 2.0,
+    "swsOld": "2",
+    "attendantNumber": 100,
+    "registrations": 0,
+    "publishedGrades": 0,
+    "prelimPublishedGrades": 0,
+    "totalGrades": 0,
+    "appointments": [
+      {
+        "rooms": [
+          "30.33 Messtechnik-Hörsaal (MTI)"
+        ],
+        "startDate": "2025-10-31T14:00:00",
+        "endDate": "2026-02-20T15:30:00",
+        "periodScheme": 7
+      }
+    ],
+    "hasAppointment": true,
+    "sortAppointment": "2025-10-31T14:00:00",
+    "lecturers": [
+      {
+        "lastName": "Schulze",
+        "firstName": "Volker",
+        "eMail": "volker.schulze@kit.edu",
+        "title": "Prof. Dr.-Ing.",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "editors": [
+      {
+        "lastName": "Fuchs",
+        "firstName": "Karin",
+        "eMail": "karin.fuchs@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      },
+      {
+        "lastName": "Schuster",
+        "firstName": "Lilia",
+        "eMail": "lilia.schuster@kit.edu",
+        "title": "",
+        "salutation": null,
+        "isLecturerEval": false
+      }
+    ],
+    "regStart": null,
+    "regEnd": null,
+    "ess": null,
+    "lss": null,
+    "units": [
+      {
+        "name": "KIT-Fakultät für Maschinenbau",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau"
+      },
+      {
+        "name": "Institut für Produktionstechnik",
+        "longName": "Universität gesamt > KIT-Fakultäten > KIT-Fakultät für Maschinenbau > Institut für Produktionstechnik"
+      }
+    ],
+    "isRelevantForEvaluation": true,
+    "teachingUnit": "LE Maschinenbau",
+    "hasEvaluationRequested": false,
+    "evaluationStatus": 0,
+    "bricks": [
+      "T-MACH-108747",
+      "T-MACH-113509"
+    ],
+    "createdBy": "Semesterübertrag",
+    "hasHeadings": false
+  }
+]
